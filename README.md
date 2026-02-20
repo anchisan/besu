@@ -70,3 +70,14 @@ To learn how to run the tests and enable opcode-level JSON tracing for debugging
 [Besu User Documentation]: https://besu.hyperledger.org
 [Besu channel on Discord]: https://discord.com/invite/hyperledger
 [Contributing Guidelines]: CONTRIBUTING.md
+
+## build image with jdk-21 and jre-21
+
+command: docker build -t <image_name>:<image_tag> .
+
+## build and push image to dockerhub
+1. docker login
+2. add parameters in build-push-script
+3. chmod +x build-push-script.sh
+4. ./build-push-script.sh <version>
+

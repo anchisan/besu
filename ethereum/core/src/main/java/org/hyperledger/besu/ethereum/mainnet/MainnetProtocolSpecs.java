@@ -1218,7 +1218,6 @@ public abstract class MainnetProtocolSpecs {
                             chainId,
                             SIGNATURE_ALGORITHM.get().getHalfCurveOrder(),
                             new CodeDelegationService()))
-                    .transferLogEmitter(EIP7708TransferLogEmitter.INSTANCE)
                     .build())
         .blockAccessListFactory(
             new BlockAccessListFactory(balConfiguration.isBalApiEnabled(), true))
